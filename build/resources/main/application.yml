@@ -1,0 +1,9 @@
+spring:
+  kafka:
+    bootstrap-servers: localhost:19092
+    consumer:
+      group-id: animals-group
+      auto-offset-reset: earliest
+logging:
+  level:
+    root: INFO
